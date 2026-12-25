@@ -32,12 +32,12 @@ All architectural decisions, schemas, APIs, manuals, and requirement mappings ar
 | :--- | :--- |
 | **📄 [RideOps_Nitin_Report.pdf](docs/RideOps_Nitin_Report.pdf)** | **Official 4-Page Executive Submission Report (Monochrome Briefing)** |
 | **[PROJECT_OVERVIEW.md](docs/PROJECT_OVERVIEW.md)** | Executive briefing, stakeholder conflicts (Meera, Sandeep, Ritika), baseline problem framing, and strategic solution. |
-| **[ARCHITECTURE.md](docs/ARCHITECTURE.md)** | System topology, Mermaid workflow diagrams, state machines, and sequence flows. |
+| **[ARCHITECTURE.md](docs/architecture.md)** | System topology, Mermaid workflow diagrams, state machines, and sequence flows. |
 | **[DATABASE.md](docs/DATABASE.md)** | Full schema dictionary, ER diagram, indexing strategy, and optimistic concurrency locking. |
 | **[API_REFERENCE.md](docs/API_REFERENCE.md)** | Complete REST endpoint specifications, request/response JSON payloads, and HTTP error codes. |
 | **[USER_GUIDE.md](docs/USER_GUIDE.md)** | Step-by-step visual operator manual for L1 support agents with actual production screenshots. |
 | **[AI_IMPLEMENTATION.md](docs/AI_IMPLEMENTATION.md)** | Dual-provider (Gemini + Groq) rotation, in-memory PII scrubbing, circuit breakers, and zero-failure heuristics. |
-| **[TESTING.md](docs/TESTING.md)** | Automated test suite documentation (22 passing unit/integration tests), chaos tests, and golden dataset invariant checks. |
+| **[TESTING.md](docs/testing.md)** | Automated test suite documentation (22 passing unit/integration tests), chaos tests, and golden dataset invariant checks. |
 | **[DEPLOYMENT.md](docs/DEPLOYMENT.md)** | Render PaaS blueprint guide, Docker containerization, and environment variable dictionary. |
 | **[REQUIREMENT_MAPPING.md](docs/REQUIREMENT_MAPPING.md)** | Comprehensive 14-point traceability matrix mapping original case study specifications to exact lines of code. |
 
